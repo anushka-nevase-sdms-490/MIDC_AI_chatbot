@@ -1,0 +1,8 @@
+flask==2.3.3
+flask-cors==4.0.0
+flask-login==0.6.3
+openai>=1.0.0
+pymongo==4.5.0
+PyMuPDF==1.23.8
+gTTS==2.5.1
+requests>=2.31.0
